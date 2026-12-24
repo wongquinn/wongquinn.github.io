@@ -331,10 +331,15 @@ My research interests encompass a wide range of areas, including optimal guidanc
 - **Automatica**
 - **Journal of Guidance, Control, and Dynamics**
 - **IEEE T-AES**
+- **Astrodynamics**
 - **Acta Astronautica**
 - **Advances in Space Research**
 - **Space: Science & Technology**
 - **Aerospace Science and Technology**
+- **Astrodynamics**
+- **Optimal Control Applications and Methods**
+- **Engineering Applications of Artificial Intelligence** 
+- **IEEE ECC**
 - Young Editorial Board Member for **IET Cyber-Systems and Robotics**
 - Young Editorial Board Member for **Unmanned Systems Technology**
 
