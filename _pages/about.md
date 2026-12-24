@@ -62,6 +62,66 @@ My research interests encompass a wide range of areas, including optimal guidanc
       <p class="paper-card__summary">The paper uses adjoint control transformation to estimate difficult costate initial values for terminal-guidance TPBVPs. A physics-informed neighborhood search further refines analytical initial accelerations, reducing solve time compared with random initialization.</p>
     </div>
   </article>
+
+  {% assign paper_image_paths = site.static_files | map: "path" %}
+  <article class="paper-card">
+    {%- if paper_image_paths contains "/images/papers/ur4.png" %}
+    <div class="paper-card__media">
+      <img src="/images/papers/ur4.png" alt="Fixed-wing UAVs monitoring a wildfire perimeter in wind" loading="lazy">
+    </div>
+    {%- endif %}
+    <div class="paper-card__body"{% unless paper_image_paths contains "/images/papers/ur4.png" %} style="grid-column: 1 / -1;"{% endunless %}>
+      <div class="paper-card__topline"><span class="paper-card__id">UR4</span><span class="paper-card__tag">Distributed guidance</span></div>
+      <h3>Wind-Aware Distributed Guidance of Fixed-Wing UAVs for Persistent Wildfire Boundary Surveillance</h3>
+      <p class="paper-card__meta">Xu Y, <strong>Wang K</strong>. Under review.</p>
+      <p class="paper-card__summary">Wind affects the ground speed and track of each fixed-wing UAV patrolling a wildfire perimeter. This study examines how distributed guidance can account for these effects as the aircraft coordinate repeated observations along the boundary.</p>
+    </div>
+  </article>
+
+  <article class="paper-card">
+    {%- if paper_image_paths contains "/images/papers/ur5.png" %}
+    <div class="paper-card__media">
+      <img src="/images/papers/ur5.png" alt="Trajectory shaping with impact-time and field-of-view constraints" loading="lazy">
+    </div>
+    {%- endif %}
+    <div class="paper-card__body"{% unless paper_image_paths contains "/images/papers/ur5.png" %} style="grid-column: 1 / -1;"{% endunless %}>
+      <div class="paper-card__topline"><span class="paper-card__id">UR5</span><span class="paper-card__tag">Trajectory shaping</span></div>
+      <h3>Near-Optimal Trajectory-Shaping Guidance With Impact-Time and Field-of-View Constraints</h3>
+      <p class="paper-card__meta">Lu F, <strong>Wang K</strong>, Chen Z. Under review at <em>IEEE Transactions on Aerospace and Electronic Systems</em>.</p>
+      <p class="paper-card__summary">The guidance problem is to reach a target at a prescribed time while keeping it within the sensor’s field of view throughout the approach. The study uses trajectory shaping to seek a near-optimal solution subject to both constraints.</p>
+    </div>
+  </article>
+</div>
+
+## 2027
+<div class="paper-list">
+  <article class="paper-card">
+    {%- if paper_image_paths contains "/images/papers/j16.png" %}
+    <a class="paper-card__media" href="https://doi.org/10.1016/j.apm.2026.117498">
+      <img src="/images/papers/j16.png" alt="Parameterized Pontryagin neural networks for constrained optimal control" loading="lazy">
+    </a>
+    {%- endif %}
+    <div class="paper-card__body"{% unless paper_image_paths contains "/images/papers/j16.png" %} style="grid-column: 1 / -1;"{% endunless %}>
+      <div class="paper-card__topline"><span class="paper-card__id">J16</span><span class="paper-card__tag">Parametric optimal control</span></div>
+      <h3><a href="https://doi.org/10.1016/j.apm.2026.117498">Parameterized Pontryagin Neural Networks for Constrained Parametric Optimal Control</a></h3>
+      <p class="paper-card__meta">Yi X, Wang L, Teng J, <strong>Wang K</strong>, Peng H, Wang X. <em>Applied Mathematical Modelling</em>, 2027, Article 117498. <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=tdmzdbgAAAAJ&amp;sortby=pubdate&amp;citation_for_view=tdmzdbgAAAAJ:-jrNzM816MMC">Google Scholar</a></p>
+      <p class="paper-card__summary">A single neural network uses Pontryagin’s necessary conditions to approximate state, costate, and control trajectories for different problem parameters. The network satisfies prescribed state boundary conditions by construction. Its training loss uses the Fischer–Burmeister function to express complementarity for inequality constraints.</p>
+    </div>
+  </article>
+
+  <article class="paper-card">
+    {%- if paper_image_paths contains "/images/papers/j15.png" %}
+    <a class="paper-card__media" href="https://doi.org/10.1016/j.ast.2026.114224">
+      <img src="/images/papers/j15.png" alt="Convex trajectory shaping under field-of-view and acceleration constraints" loading="lazy">
+    </a>
+    {%- endif %}
+    <div class="paper-card__body"{% unless paper_image_paths contains "/images/papers/j15.png" %} style="grid-column: 1 / -1;"{% endunless %}>
+      <div class="paper-card__topline"><span class="paper-card__id">J15</span><span class="paper-card__tag">Convex shaping</span></div>
+      <h3><a href="https://doi.org/10.1016/j.ast.2026.114224">Field-of-view and acceleration-constrained convex shaping for impact time control</a></h3>
+      <p class="paper-card__meta">Ding C, Wang P, <strong>Wang K</strong>, Guo Y, Hong H. <em>Aerospace Science and Technology</em>, 2027, 180 (Part 8), 114224. <a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=zh-CN&amp;user=tdmzdbgAAAAJ&amp;sortby=pubdate&amp;citation_for_view=tdmzdbgAAAAJ:1yWc8FF-_SYC">Google Scholar</a></p>
+      <p class="paper-card__summary">A trigonometric expansion of a transformed state variable makes the acceleration bound a convex quadratic constraint on the shaping coefficients. Lossless convexification gives the field-of-view bound the same form. A second-order cone program then determines the coefficients without an explicit time-to-go estimate.</p>
+    </div>
+  </article>
 </div>
 
 ## 2026
@@ -284,4 +344,3 @@ My research interests encompass a wide range of areas, including optimal guidanc
   
 # 🌍 Visitors Info
  <a href="https://info.flagcounter.com/LJvB"><img src="https://s01.flagcounter.com/count2/LJvB/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_10/viewers_0/labels_0/pageviews_1/flags_0/percent_0/" alt="Flag Counter" border="0"></a>
-
