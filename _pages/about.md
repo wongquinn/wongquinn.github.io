@@ -87,7 +87,7 @@ My research interests encompass a wide range of areas, including optimal guidanc
     <div class="paper-card__body"{% unless paper_image_paths contains "/images/papers/ur5.png" %} style="grid-column: 1 / -1;"{% endunless %}>
       <div class="paper-card__topline"><span class="paper-card__id">UR5</span><span class="paper-card__tag">Trajectory shaping</span></div>
       <h3>Near-Optimal Trajectory-Shaping Guidance With Impact-Time and Field-of-View Constraints</h3>
-      <p class="paper-card__meta">Lu F, <strong>Wang K</strong>, Chen Z. Under review at <em>IEEE Transactions on Aerospace and Electronic Systems</em>.</p>
+      <p class="paper-card__meta">Lu F, <strong>Wang K</strong>, Chen Z. Under review.</p>
       <p class="paper-card__summary">The guidance problem is to reach a target at a prescribed time while keeping it within the sensor’s field of view throughout the approach. The study uses trajectory shaping to seek a near-optimal solution subject to both constraints.</p>
     </div>
   </article>
